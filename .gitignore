@@ -1,0 +1,11 @@
+.scala-build/
+.bsp/
+.metals/
+.bloop/
+.idea/
+.vscode/
+target/
+result/
+result.csv
+*.class
+*.log
